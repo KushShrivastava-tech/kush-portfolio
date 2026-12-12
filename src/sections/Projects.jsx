@@ -77,7 +77,7 @@ function Projects() {
                   className="project-link"
                   href={project.url}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   aria-label={`View ${project.title} on GitHub`}
                 >
                   <ArrowUpRight className="project-arrow" size={25} />

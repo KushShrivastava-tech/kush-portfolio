@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from "react";
-import { ArrowUpRight, Menu, X } from "lucide-react";
+import { ArrowUpRight, Linkedin, Menu, X } from "lucide-react";
 
 function Navbar() {
   const [open, setOpen] = useState(false);
@@ -23,9 +23,20 @@ function Navbar() {
         <a href="#contact" onClick={() => setOpen(false)}>Contact</a>
       </div>
 
-      <a href="#contact" className="nav-cta">
-        Let's Talk <ArrowUpRight size={16} />
-      </a>
+      <div className="nav-actions">
+        <a
+          href="https://www.linkedin.com/in/kushshrivastava-73a23a2aa"
+          className="nav-linkedin"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Connect on LinkedIn"
+        >
+          <Linkedin size={18} />
+        </a>
+        <a href="#contact" className="nav-cta">
+          Let's Talk <ArrowUpRight size={16} />
+        </a>
+      </div>
 
       <button
         className="mobile-menu"

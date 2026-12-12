@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 
 function Contact() {
   return (
@@ -18,6 +18,14 @@ function Contact() {
             <a href="tel:+918052993746">
               <Phone size={17} />
               <span>+91 8052993746</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/kushshrivastava-73a23a2aa"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Linkedin size={17} />
+              <span>Connect on LinkedIn</span>
             </a>
           </div>
           <a href="#home" className="contact-button">Back to home <ArrowUpRight size={17} /></a>

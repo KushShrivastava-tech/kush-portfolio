@@ -6,7 +6,7 @@ function Footer() {
       <div className="footer-links">
         <a href="#home" className="footer-brand">KUSH<span>®</span></a>
         <a
-          href="https://www.linkedin.com/in/kushshrivastava-73a23a2aa"
+          href="https://www.linkedin.com/in/kush-shrivastava-73a23a2aa/"
           className="footer-linkedin"
           target="_blank"
           rel="noopener noreferrer"

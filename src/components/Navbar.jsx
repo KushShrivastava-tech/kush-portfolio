@@ -25,7 +25,7 @@ function Navbar() {
 
       <div className="nav-actions">
         <a
-          href="https://www.linkedin.com/in/kushshrivastava-73a23a2aa"
+          href="https://www.linkedin.com/in/kush-shrivastava-73a23a2aa/"
           className="nav-linkedin"
           target="_blank"
           rel="noopener noreferrer"
